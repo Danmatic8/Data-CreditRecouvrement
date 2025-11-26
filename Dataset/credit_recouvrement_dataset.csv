@@ -1,0 +1,501 @@
+customer_id,age,income_monthly,contract_amount,credit_score,payment_delay_days,is_fragile_customer,reminder_stage,default_risk_level,paid_status,amount_recovered,region,energy_consumption_kwh
+1,69,5710,5667,824,7,0,Final Notice,High,Paid,6265,Est,2394
+2,32,6068,7767,345,49,0,Phone Call,Low,Unpaid,1895,Nord,3762
+3,78,4975,5842,412,66,0,Email 2,Medium,Paid,6524,Nord,4582
+4,38,3733,5888,532,43,0,Email 2,Low,Paid,1073,Est,4897
+5,41,4084,5508,316,124,0,Final Notice,Low,Paid,5184,Ile-de-France,6802
+6,20,5098,8769,659,57,1,Email 1,Medium,Partially Paid,2402,Est,5168
+7,39,3611,9546,522,2,0,Email 2,Medium,Partially Paid,4895,Sud,5580
+8,70,6148,1022,747,85,0,Final Notice,Low,Paid,7331,Est,1083
+9,19,6595,519,664,69,1,Phone Call,Low,Paid,9343,Nord,5707
+10,47,2050,2304,625,129,0,Final Notice,Medium,Unpaid,1956,Est,451
+11,55,6578,1220,766,171,0,Email 2,Low,Paid,7023,Ouest,1824
+12,19,6451,1050,713,1,0,Phone Call,Low,Paid,3907,Sud,2051
+13,81,4312,2436,754,101,0,Final Notice,High,Partially Paid,807,Est,1379
+14,77,6990,5473,885,34,0,None,Medium,Unpaid,8378,Nord,7489
+15,38,2056,2343,532,97,1,Phone Call,Low,Paid,4827,Sud,2007
+16,50,4176,2745,523,29,0,None,Medium,Partially Paid,4524,Nord,4948
+17,75,6445,4712,711,115,0,Email 1,Medium,Unpaid,9499,Ile-de-France,7024
+18,39,6062,1965,871,7,0,Phone Call,High,Paid,2284,Ouest,1124
+19,66,4286,6128,634,149,1,None,Medium,Unpaid,5313,Ile-de-France,645
+20,76,4384,7426,521,43,1,Email 2,Low,Partially Paid,757,Ouest,5665
+21,59,2196,6471,336,35,0,Email 2,Low,Partially Paid,4887,Est,4274
+22,77,4437,6459,577,76,0,Email 1,Low,Partially Paid,3854,Sud,5455
+23,32,4130,7963,495,30,0,Phone Call,Medium,Paid,3558,Est,2481
+24,79,3503,3328,783,46,0,Phone Call,Low,Paid,9772,Ouest,988
+25,79,1270,3819,541,54,0,Phone Call,Medium,Paid,961,Ouest,7616
+26,64,7914,2471,623,105,0,Email 1,Low,Paid,3847,Ouest,7365
+27,79,5931,2991,491,157,1,Phone Call,Low,Paid,6726,Nord,1205
+28,68,2153,3856,316,120,0,Email 2,High,Unpaid,3575,Sud,2649
+29,72,3583,4325,823,54,0,None,Low,Unpaid,9067,Est,2090
+30,81,3631,194,700,143,0,Email 2,Low,Partially Paid,2418,Est,5696
+31,20,5863,2774,321,11,0,Email 2,Medium,Unpaid,4198,Ile-de-France,4098
+32,68,1157,6998,773,144,0,None,Low,Partially Paid,1001,Ouest,3875
+33,24,3819,893,419,143,0,Email 2,Medium,Paid,5244,Ouest,2912
+34,38,1467,2216,509,139,0,Email 1,Medium,Paid,7119,Ouest,1020
+35,56,5268,5879,605,135,0,None,Low,Paid,4066,Est,4745
+36,35,5927,6266,569,2,1,Email 2,Medium,Partially Paid,2845,Ile-de-France,2161
+37,21,1945,914,584,143,0,Final Notice,Medium,Paid,9673,Nord,4587
+38,77,6267,445,526,29,0,Email 2,Low,Partially Paid,8849,Sud,7614
+39,31,7619,8654,680,22,0,Email 1,Low,Paid,5316,Nord,6553
+40,26,4985,2543,759,91,0,Phone Call,Low,Partially Paid,422,Est,6629
+41,70,4519,7883,306,114,0,Email 2,High,Unpaid,6715,Ouest,7476
+42,19,3545,1084,328,103,1,Phone Call,Low,Partially Paid,4266,Sud,5576
+43,77,1339,7890,332,117,0,Final Notice,Medium,Unpaid,7549,Est,5169
+44,61,3579,9931,378,4,0,Email 2,Medium,Unpaid,6316,Est,7868
+45,25,5764,927,758,103,0,None,Medium,Unpaid,2710,Est,3739
+46,64,4936,3631,869,107,0,Phone Call,Low,Unpaid,8644,Sud,3265
+47,52,5635,7247,837,64,0,Final Notice,Low,Unpaid,8069,Sud,7360
+48,53,4575,4551,781,120,0,None,Medium,Partially Paid,1657,Ile-de-France,4535
+49,67,6842,3976,729,29,0,None,Low,Paid,2541,Ile-de-France,2744
+50,21,7445,6059,584,148,0,None,Low,Paid,6763,Nord,7712
+51,19,7902,226,815,83,0,None,Low,Paid,3075,Sud,4952
+52,23,6120,3277,398,149,0,Email 2,Low,Paid,3164,Sud,1145
+53,71,5824,8895,696,31,0,Email 2,High,Paid,2053,Sud,6534
+54,21,6932,6124,788,160,1,Email 2,Low,Unpaid,8479,Ile-de-France,3656
+55,71,3308,5209,338,15,0,Final Notice,Low,Unpaid,5737,Est,6549
+56,80,3579,4246,570,37,0,Final Notice,Low,Unpaid,3217,Ouest,2781
+57,35,7695,7296,456,141,0,Final Notice,Medium,Paid,1447,Ile-de-France,3299
+58,61,1724,3468,374,35,0,Email 1,Medium,Paid,6009,Sud,6868
+59,51,3756,3897,429,150,0,Final Notice,Low,Paid,607,Ile-de-France,1038
+60,79,2381,1892,383,113,1,Email 2,Medium,Paid,4552,Nord,7540
+61,31,4124,5832,321,65,0,Email 2,Medium,Paid,1764,Sud,5043
+62,65,5285,3576,758,104,0,Email 1,High,Paid,9417,Nord,541
+63,32,6513,3517,838,84,0,Email 1,Medium,Unpaid,9427,Sud,2650
+64,79,7826,1745,681,1,0,Final Notice,Low,Partially Paid,9221,Ile-de-France,4325
+65,57,1055,9497,739,74,0,Phone Call,Low,Paid,2671,Est,7399
+66,70,5604,3130,320,66,1,Email 1,Low,Paid,6519,Ouest,696
+67,41,2638,2972,602,179,1,None,Low,Paid,3962,Nord,6154
+68,43,2744,3172,383,150,0,Email 2,High,Paid,3177,Ile-de-France,1605
+69,77,7393,1954,752,153,0,None,Low,Unpaid,3722,Est,961
+70,58,809,4121,686,54,0,Email 2,Low,Paid,4906,Ile-de-France,7657
+71,46,3671,4762,806,5,0,Email 2,Medium,Paid,7263,Nord,2740
+72,32,1597,6614,556,162,0,Email 1,Medium,Paid,5054,Ouest,5194
+73,62,5772,5131,869,149,0,Email 1,Low,Paid,9667,Ile-de-France,6568
+74,82,5924,2808,826,170,0,None,Low,Partially Paid,808,Sud,7336
+75,26,1815,7212,461,142,1,Email 2,Low,Partially Paid,9170,Est,3831
+76,18,2624,9624,462,85,0,None,Medium,Partially Paid,725,Ile-de-France,6691
+77,25,5269,8493,823,59,0,Phone Call,Low,Paid,7701,Est,1651
+78,80,3936,3607,570,100,0,None,Low,Paid,1216,Sud,7062
+79,28,2993,6556,791,11,0,Final Notice,Medium,Paid,4051,Ouest,5836
+80,25,1023,4312,507,48,0,None,Low,Unpaid,2197,Ouest,3336
+81,52,6158,8070,838,41,0,Final Notice,Medium,Paid,2806,Sud,5707
+82,52,7120,8866,883,165,0,Final Notice,Low,Paid,8970,Est,1836
+83,50,6698,636,359,81,0,Final Notice,Low,Partially Paid,972,Ile-de-France,6952
+84,22,5748,1725,729,172,0,Phone Call,High,Partially Paid,5634,Sud,1549
+85,58,4958,8073,608,34,0,None,Medium,Paid,7483,Nord,7964
+86,45,6136,8677,819,157,0,None,Low,Paid,2123,Est,6053
+87,24,4725,8170,890,157,0,Phone Call,Medium,Paid,8790,Ouest,364
+88,29,7770,8766,326,133,0,Email 2,Medium,Unpaid,224,Sud,2759
+89,51,7738,8709,861,66,1,Email 1,Medium,Paid,9032,Ouest,7609
+90,50,5584,6590,498,79,0,None,Low,Unpaid,1814,Est,7075
+91,65,6380,3700,686,6,0,Email 1,High,Paid,1106,Ouest,7993
+92,40,4800,6883,648,179,0,Phone Call,Low,Unpaid,124,Sud,7545
+93,79,2433,9246,835,13,0,Email 2,Low,Unpaid,3246,Est,2821
+94,54,2952,5071,677,72,0,Email 2,Low,Paid,2931,Nord,1562
+95,61,1310,1305,857,142,0,Email 2,Low,Unpaid,2971,Sud,4352
+96,52,1184,2090,826,148,1,Phone Call,Medium,Paid,2017,Ile-de-France,1545
+97,82,1204,5399,452,162,0,Final Notice,Low,Unpaid,7415,Sud,2398
+98,64,7766,3672,505,65,0,Final Notice,Low,Partially Paid,2415,Est,3025
+99,20,5413,6075,754,90,0,Email 1,High,Paid,3096,Sud,1732
+100,18,5371,6420,572,129,1,Final Notice,Low,Partially Paid,1609,Nord,6773
+101,22,2800,4480,535,162,0,Final Notice,Low,Unpaid,717,Nord,2474
+102,31,3556,4857,820,19,0,Email 2,Low,Paid,3561,Ile-de-France,7204
+103,44,2468,2813,800,9,0,Email 2,Low,Paid,9208,Ouest,5090
+104,26,6789,5688,416,24,0,Email 1,Low,Partially Paid,6782,Est,6340
+105,32,7714,1066,685,24,0,None,Medium,Unpaid,1048,Est,612
+106,59,2260,5044,643,53,0,Email 1,Low,Paid,9549,Ouest,315
+107,68,7990,3532,883,32,0,Email 1,Low,Paid,8307,Nord,7399
+108,80,7940,788,694,163,0,Phone Call,Medium,Paid,7905,Nord,3431
+109,69,4436,4343,363,94,1,Phone Call,Medium,Paid,9993,Sud,2272
+110,21,3524,3801,371,13,0,Email 1,Low,Paid,5578,Ile-de-France,3253
+111,40,5609,8633,573,64,0,Email 1,Medium,Unpaid,1620,Ile-de-France,7550
+112,32,4978,5282,619,109,0,Email 1,Low,Paid,6548,Ile-de-France,1806
+113,60,6064,6804,637,79,0,Final Notice,Low,Partially Paid,7381,Sud,2206
+114,46,7400,4522,665,53,0,Phone Call,Medium,Paid,4780,Ile-de-France,1667
+115,53,6797,1859,794,124,0,Email 1,Low,Paid,3792,Ouest,2308
+116,30,2848,9281,465,179,0,Email 2,High,Paid,2941,Sud,2431
+117,49,4946,2582,843,130,0,Email 2,Low,Paid,5695,Ouest,2253
+118,76,5580,8158,310,168,0,Final Notice,Medium,Partially Paid,6401,Sud,1228
+119,45,1516,1051,600,133,0,Final Notice,Low,Unpaid,9169,Ile-de-France,3610
+120,83,6365,9014,401,24,0,None,Medium,Partially Paid,6197,Ouest,4423
+121,59,5344,2179,724,140,0,None,Medium,Unpaid,5450,Ouest,7967
+122,62,5776,2817,691,116,0,None,Medium,Unpaid,8975,Ouest,3753
+123,79,5383,4624,513,135,0,Final Notice,Low,Paid,8432,Sud,2465
+124,74,2623,9792,387,148,0,Final Notice,Medium,Unpaid,5874,Est,5683
+125,23,2881,8577,852,24,0,Final Notice,Medium,Partially Paid,1553,Ile-de-France,4997
+126,45,4219,7411,700,78,0,Email 2,Medium,Paid,1012,Ouest,5818
+127,45,7038,7286,887,67,0,Final Notice,Medium,Partially Paid,8378,Est,6101
+128,61,2374,2165,345,172,0,Email 2,Medium,Paid,1881,Ile-de-France,3021
+129,47,7097,868,762,11,0,None,Low,Paid,6799,Ile-de-France,4667
+130,79,1049,5590,891,31,0,None,Low,Partially Paid,4586,Ouest,1179
+131,79,1473,6745,609,127,0,None,Low,Paid,8622,Ouest,6868
+132,18,5333,5183,385,95,0,Email 1,Low,Paid,8430,Sud,6256
+133,44,2965,5332,391,91,1,Email 1,High,Unpaid,6447,Est,3611
+134,79,1570,5897,541,140,0,Phone Call,Medium,Partially Paid,2345,Est,5237
+135,20,4762,9238,301,30,0,Phone Call,High,Paid,75,Ouest,2841
+136,44,5163,5026,524,77,0,Phone Call,Low,Partially Paid,9548,Ile-de-France,3120
+137,26,2784,6116,888,19,0,Email 1,High,Paid,5877,Ouest,6356
+138,79,1877,3435,415,145,0,Email 1,Medium,Paid,6785,Ile-de-France,328
+139,54,1035,8138,402,59,0,Phone Call,Medium,Unpaid,4922,Ile-de-France,270
+140,68,1188,4973,493,133,1,Phone Call,Medium,Partially Paid,8090,Ouest,394
+141,61,3837,1581,465,159,0,Final Notice,Low,Paid,2330,Nord,4384
+142,41,5658,6405,389,92,0,Phone Call,Medium,Unpaid,4686,Est,525
+143,76,2648,3551,421,42,0,Final Notice,Medium,Unpaid,1902,Ile-de-France,5172
+144,49,7344,154,442,129,0,Email 2,Low,Paid,4670,Ile-de-France,5298
+145,69,5519,7743,405,59,0,Email 1,Low,Paid,7143,Nord,6901
+146,79,3614,3562,727,150,0,Phone Call,High,Paid,2059,Sud,1018
+147,75,4174,932,604,30,0,Email 1,High,Partially Paid,140,Nord,3353
+148,69,7862,6054,616,4,0,Email 1,High,Partially Paid,1789,Nord,598
+149,29,4078,8619,308,161,0,Email 1,Medium,Partially Paid,16,Ile-de-France,6017
+150,56,2052,7321,372,9,1,Email 2,Low,Unpaid,464,Est,2909
+151,19,7796,3410,658,88,1,None,Low,Partially Paid,4471,Nord,5061
+152,20,4781,3400,522,129,0,Phone Call,Low,Paid,1827,Sud,925
+153,73,5473,6822,715,125,0,None,Low,Paid,8711,Ouest,3879
+154,76,2922,7318,852,10,0,None,Low,Paid,5956,Nord,1958
+155,19,5330,7876,669,177,1,None,Low,Paid,89,Nord,2218
+156,19,2950,3775,563,158,0,Email 1,Low,Partially Paid,4815,Sud,6491
+157,71,5659,3154,617,55,0,Final Notice,High,Unpaid,2851,Est,245
+158,18,7681,8070,383,82,0,Email 1,Low,Paid,2843,Nord,5837
+159,36,7749,2243,617,136,0,Email 1,High,Paid,9117,Nord,5515
+160,19,2129,5307,410,98,1,None,Medium,Partially Paid,6543,Est,6825
+161,70,7041,9603,550,148,1,Email 1,Low,Paid,5901,Sud,4665
+162,61,7741,2638,682,72,0,None,Low,Paid,969,Nord,3677
+163,49,2158,4647,306,155,0,Final Notice,Low,Paid,1094,Est,292
+164,49,7802,5719,758,114,0,Phone Call,Low,Paid,6124,Nord,5287
+165,72,3282,8456,383,6,0,None,Medium,Unpaid,7347,Ouest,6737
+166,73,5342,6712,507,79,0,Final Notice,Low,Paid,3195,Ile-de-France,3988
+167,34,2817,5105,689,143,0,Phone Call,Low,Paid,1404,Ouest,151
+168,55,2131,922,613,96,0,Email 2,Low,Paid,6940,Nord,7125
+169,41,5144,1043,321,3,0,None,High,Unpaid,4290,Sud,2510
+170,28,5061,6250,709,3,1,None,Medium,Paid,3982,Ile-de-France,1920
+171,33,7927,4525,814,102,0,Email 2,Medium,Paid,5555,Ouest,3064
+172,76,2158,9066,426,39,0,Email 2,Low,Paid,7954,Est,2621
+173,20,5915,2298,313,16,1,None,Medium,Paid,4713,Sud,1969
+174,37,5437,4342,311,100,0,Email 2,Medium,Paid,3092,Ouest,2668
+175,76,5654,3795,386,102,0,Email 1,Medium,Partially Paid,4159,Est,5982
+176,53,3977,3552,823,123,1,Phone Call,High,Paid,6308,Nord,5650
+177,36,2928,9206,836,51,1,Phone Call,Low,Paid,7478,Est,1967
+178,84,2980,1408,600,51,0,Phone Call,High,Unpaid,8476,Ouest,7565
+179,36,5692,4277,542,163,0,Email 1,High,Paid,4933,Ouest,7702
+180,37,7843,8805,421,123,0,Email 2,Low,Paid,4926,Nord,7963
+181,69,937,6952,446,165,0,Final Notice,Low,Paid,9379,Est,2838
+182,50,7127,6135,866,177,1,Email 2,High,Unpaid,3969,Est,3369
+183,57,4272,3694,655,62,0,None,Low,Paid,2965,Nord,3299
+184,56,6249,4941,608,115,0,Phone Call,Medium,Unpaid,4319,Est,2679
+185,18,3632,1509,587,61,0,Email 2,High,Partially Paid,8975,Nord,6203
+186,28,4379,4666,606,6,0,Final Notice,Medium,Paid,7108,Sud,5630
+187,74,6771,4591,893,154,0,None,Low,Unpaid,9141,Ouest,4105
+188,67,3831,1655,848,91,0,Email 1,Medium,Paid,3939,Sud,5035
+189,40,4964,904,651,13,1,Email 1,Low,Paid,44,Ile-de-France,7332
+190,48,3393,1379,611,85,0,Final Notice,Medium,Unpaid,1810,Ile-de-France,7961
+191,59,6996,7183,358,132,0,None,Low,Partially Paid,4566,Ile-de-France,340
+192,24,6369,6086,334,129,0,Phone Call,Medium,Partially Paid,9021,Nord,3540
+193,33,5100,5719,744,61,0,Email 2,Medium,Paid,1909,Est,4731
+194,77,7069,1487,392,148,0,None,Medium,Paid,6364,Sud,1507
+195,19,4618,2779,506,78,0,Email 1,Medium,Partially Paid,2581,Sud,3602
+196,18,4938,2206,652,148,0,Final Notice,Medium,Paid,691,Sud,4138
+197,65,4623,8273,631,137,0,Final Notice,Medium,Paid,931,Sud,182
+198,29,4842,4323,458,57,0,Email 2,Low,Paid,7910,Ile-de-France,5177
+199,54,2706,4931,323,119,0,Final Notice,Medium,Paid,6382,Sud,3868
+200,49,7054,2868,703,166,0,Final Notice,Low,Unpaid,3406,Est,1050
+201,26,1560,3286,815,132,0,None,High,Paid,8339,Ile-de-France,710
+202,36,7791,2673,663,64,0,Phone Call,Low,Unpaid,1032,Sud,4769
+203,65,7038,2699,681,12,0,Email 2,Low,Paid,1311,Nord,6529
+204,20,6890,4133,831,81,0,None,Medium,Partially Paid,8579,Ouest,5184
+205,37,4245,8528,451,172,0,Phone Call,Low,Paid,3121,Ouest,3705
+206,41,6831,1404,861,159,0,None,Low,Paid,1873,Ouest,4654
+207,71,1699,7468,719,163,1,None,Medium,Paid,9107,Ile-de-France,3383
+208,50,5255,5977,549,138,0,Final Notice,Medium,Paid,6781,Sud,2273
+209,41,3747,1401,416,148,0,Phone Call,Medium,Paid,3748,Ile-de-France,3584
+210,53,2519,2641,811,51,0,Email 2,Low,Unpaid,277,Est,1622
+211,55,1080,2151,877,116,1,Email 2,Medium,Partially Paid,1859,Nord,6668
+212,42,4066,6909,634,25,0,Phone Call,Low,Paid,5929,Nord,2701
+213,35,2687,8733,717,33,0,Final Notice,Medium,Paid,6792,Ouest,2757
+214,83,4066,9096,594,51,0,Email 1,Medium,Paid,4713,Ouest,6180
+215,71,1466,174,670,111,0,None,Medium,Paid,4675,Ouest,5762
+216,52,4988,7081,485,81,0,Final Notice,Low,Partially Paid,1170,Sud,7425
+217,78,1471,5575,545,179,0,Phone Call,Low,Unpaid,8681,Est,2259
+218,58,2769,8332,567,156,1,None,Low,Paid,9374,Est,2549
+219,50,4956,7284,536,165,0,Email 2,Low,Paid,5308,Est,3930
+220,50,7577,5896,829,41,0,Email 1,Low,Paid,2462,Est,221
+221,31,3922,7241,851,20,0,Email 2,Medium,Partially Paid,9822,Ouest,4468
+222,38,5924,1722,320,41,1,Phone Call,Low,Paid,287,Nord,1417
+223,65,6385,8141,819,140,0,None,High,Partially Paid,5953,Ouest,4593
+224,37,5499,441,399,112,1,Phone Call,Low,Partially Paid,4282,Est,2618
+225,25,5577,2174,777,104,0,None,Medium,Paid,1907,Ouest,5180
+226,24,4700,8092,898,16,0,Final Notice,Medium,Partially Paid,1161,Est,1330
+227,84,7477,745,597,119,0,Email 1,Low,Paid,129,Ile-de-France,1233
+228,34,6324,4363,825,136,0,Final Notice,Low,Partially Paid,6337,Nord,7707
+229,50,7781,8901,633,168,0,Final Notice,Medium,Paid,2363,Ile-de-France,1401
+230,65,7588,6236,301,128,0,Phone Call,Low,Paid,8151,Sud,4134
+231,76,7176,8746,674,129,0,Email 1,High,Unpaid,5983,Ouest,7835
+232,39,1323,3069,592,59,0,None,Medium,Unpaid,143,Sud,2010
+233,47,3193,3128,852,47,0,None,High,Unpaid,8207,Ouest,6812
+234,55,3917,7743,617,28,0,Email 2,Low,Paid,7469,Ile-de-France,1605
+235,68,3393,2781,801,96,0,None,Medium,Partially Paid,244,Est,3285
+236,71,2768,3729,680,9,0,Phone Call,Medium,Paid,926,Est,2016
+237,25,5997,4325,313,57,0,Final Notice,Medium,Unpaid,3178,Ouest,7140
+238,44,2553,3167,803,20,1,Final Notice,Low,Paid,2176,Est,5015
+239,44,6732,6041,530,27,0,Final Notice,Medium,Unpaid,5002,Ile-de-France,7096
+240,38,7737,1486,383,33,0,Email 1,Low,Unpaid,886,Est,3648
+241,47,3096,2966,429,7,1,None,Medium,Partially Paid,8532,Ile-de-France,2857
+242,45,6990,4888,444,176,0,Phone Call,Low,Paid,3398,Sud,2056
+243,81,6040,5590,327,78,0,Email 1,High,Paid,8497,Ile-de-France,6564
+244,78,3061,4224,365,144,0,Email 2,Low,Unpaid,9099,Nord,278
+245,65,3086,8440,462,86,1,Phone Call,Medium,Paid,2654,Nord,996
+246,36,5975,3950,528,87,0,Phone Call,High,Unpaid,7392,Nord,6462
+247,21,7293,5515,560,172,0,Phone Call,Medium,Paid,1371,Ouest,7032
+248,52,5002,7779,748,68,0,Final Notice,Medium,Paid,7135,Ouest,6168
+249,81,3678,6919,723,159,0,Phone Call,Low,Unpaid,320,Ouest,1651
+250,66,4943,9428,759,171,0,None,High,Partially Paid,4654,Ile-de-France,591
+251,34,4444,8478,600,86,0,Phone Call,Low,Paid,5300,Ouest,160
+252,61,5232,9542,602,100,0,Final Notice,Medium,Paid,6761,Sud,1177
+253,47,5945,1433,586,7,0,Phone Call,Medium,Paid,6854,Nord,5899
+254,63,7747,4250,694,76,0,Email 2,Medium,Partially Paid,5505,Ile-de-France,6781
+255,23,6176,6866,309,86,0,Email 2,Low,Paid,9323,Nord,2995
+256,54,2855,2811,569,42,0,Final Notice,Medium,Unpaid,6553,Ouest,7231
+257,41,5520,4953,891,128,0,None,Medium,Unpaid,4042,Ile-de-France,4260
+258,63,6786,6312,660,108,0,None,Low,Paid,9009,Est,3783
+259,70,2076,7579,556,178,0,Email 1,High,Partially Paid,7498,Sud,685
+260,77,6611,5508,432,151,0,Final Notice,Low,Paid,6636,Ouest,5923
+261,80,3566,7815,575,151,0,Phone Call,Low,Paid,7362,Ouest,6414
+262,49,1102,9042,812,16,0,Final Notice,Low,Unpaid,11,Sud,7540
+263,50,1438,1862,612,132,0,Email 1,Low,Paid,194,Sud,4060
+264,84,855,7201,875,147,0,Final Notice,High,Paid,2537,Est,3870
+265,35,5621,7774,583,20,1,Final Notice,Low,Paid,2842,Ouest,634
+266,42,1325,6222,420,57,1,Email 1,Low,Paid,2229,Ouest,3562
+267,71,5369,581,406,158,0,None,Low,Paid,3009,Nord,4111
+268,75,4923,253,503,109,0,Phone Call,Medium,Partially Paid,7984,Ile-de-France,6936
+269,84,2925,7717,464,138,1,Email 1,Medium,Partially Paid,2077,Ile-de-France,3498
+270,63,4087,1624,604,179,0,Email 2,Low,Partially Paid,7845,Nord,2255
+271,41,1164,2220,796,142,0,None,Low,Paid,3867,Ile-de-France,6066
+272,49,7609,2443,855,134,0,Email 2,High,Paid,4873,Sud,7429
+273,64,5421,5236,455,27,0,None,Low,Paid,8635,Ile-de-France,7057
+274,40,7642,5860,666,50,0,Phone Call,Low,Paid,297,Ile-de-France,1104
+275,83,6231,1340,550,4,0,Phone Call,Low,Paid,5856,Nord,2599
+276,44,5778,160,633,4,0,Final Notice,Medium,Paid,9036,Est,5425
+277,19,5926,9230,810,93,0,Email 2,Low,Paid,1015,Ile-de-France,6833
+278,34,5922,1739,592,95,0,None,Medium,Paid,1384,Ile-de-France,5235
+279,50,2446,6285,319,7,0,Phone Call,Low,Unpaid,9589,Est,426
+280,26,1718,8070,581,63,0,Email 1,High,Unpaid,8745,Nord,4803
+281,60,3597,1352,300,137,0,Phone Call,Low,Partially Paid,2350,Est,2806
+282,65,7306,4303,418,37,0,Email 1,Medium,Unpaid,1269,Nord,101
+283,56,6670,8463,334,110,0,None,Low,Partially Paid,1260,Sud,1133
+284,59,2331,9750,497,111,0,Phone Call,Low,Paid,7701,Nord,2581
+285,43,4145,3649,784,80,1,Phone Call,Medium,Paid,8376,Sud,224
+286,67,7749,4297,358,135,0,None,Low,Partially Paid,4563,Sud,1204
+287,42,7682,7109,460,103,1,Phone Call,High,Partially Paid,6897,Nord,6728
+288,41,2706,6767,505,152,0,Email 1,High,Partially Paid,5672,Ouest,2799
+289,30,3886,2422,311,72,0,Phone Call,High,Partially Paid,5593,Nord,1961
+290,77,6111,9928,789,177,0,Email 2,Low,Paid,6155,Ile-de-France,5369
+291,24,6550,4190,575,48,1,Final Notice,Medium,Partially Paid,5543,Ile-de-France,7043
+292,74,5380,7060,541,35,0,Email 1,Low,Unpaid,7240,Ouest,3020
+293,53,2875,3104,515,125,0,Email 2,High,Paid,4683,Sud,7607
+294,62,1513,5236,550,67,0,None,Medium,Partially Paid,1881,Ouest,228
+295,37,1862,429,425,77,0,Email 1,Medium,Paid,8713,Ile-de-France,537
+296,82,2776,3740,516,104,0,Final Notice,Low,Partially Paid,3809,Ouest,4946
+297,25,2096,8082,605,168,1,Final Notice,Medium,Partially Paid,5807,Nord,2648
+298,33,6150,4207,484,121,0,None,Low,Paid,4883,Ouest,3229
+299,31,7029,1441,338,118,0,None,Medium,Partially Paid,7206,Sud,1321
+300,32,925,8507,522,113,0,Email 1,Low,Paid,4155,Nord,6454
+301,83,7755,438,483,9,0,Phone Call,Medium,Partially Paid,4673,Est,1001
+302,49,5432,5995,794,148,0,None,Medium,Paid,1409,Ile-de-France,6288
+303,80,7088,2808,726,163,0,Phone Call,Medium,Partially Paid,9886,Ile-de-France,3268
+304,68,4396,1850,477,139,0,Email 2,Low,Paid,5197,Ouest,5498
+305,42,4083,5704,727,90,1,Final Notice,Medium,Partially Paid,7452,Nord,6778
+306,75,6968,2521,593,1,0,Phone Call,Low,Paid,8718,Est,5629
+307,80,2403,7219,450,117,0,Final Notice,Low,Unpaid,2172,Nord,6704
+308,79,866,9001,683,12,0,Phone Call,Low,Unpaid,279,Ile-de-France,4586
+309,39,1032,5419,607,159,1,Email 2,Low,Unpaid,3977,Nord,4018
+310,75,2956,6709,635,94,0,None,Low,Partially Paid,2669,Est,1167
+311,75,1969,5487,674,143,0,Email 2,Medium,Partially Paid,7825,Ouest,126
+312,66,2958,4093,307,31,1,None,Low,Paid,9943,Sud,7037
+313,69,7171,8780,640,31,0,None,Low,Paid,3981,Nord,7364
+314,59,5006,8144,428,123,0,Final Notice,High,Paid,4769,Sud,7218
+315,32,2293,8338,651,10,0,Email 2,Low,Partially Paid,5247,Ile-de-France,647
+316,71,6977,4973,657,9,1,Phone Call,Medium,Unpaid,4427,Ouest,2768
+317,77,5518,4906,816,14,0,Email 2,Medium,Paid,6135,Ouest,666
+318,25,4807,8692,794,16,0,Final Notice,High,Unpaid,5573,Nord,803
+319,70,7691,6013,385,167,0,None,Medium,Partially Paid,4131,Ouest,5438
+320,77,7538,7224,474,145,0,Final Notice,Medium,Partially Paid,9900,Nord,4380
+321,22,3272,3257,492,152,0,Email 1,Medium,Paid,7189,Nord,3240
+322,23,3460,490,610,58,0,Email 1,Low,Paid,4535,Sud,7397
+323,64,6437,4530,418,77,0,Phone Call,Medium,Paid,2776,Ouest,1690
+324,72,3539,8920,517,123,0,Final Notice,Low,Partially Paid,9311,Nord,6109
+325,57,6201,7786,726,113,0,Phone Call,High,Paid,7697,Sud,7876
+326,69,2561,4332,713,21,0,Phone Call,Low,Paid,8386,Est,5043
+327,33,4314,8107,413,157,1,Email 1,Medium,Unpaid,662,Sud,4794
+328,30,2775,1621,444,171,0,Phone Call,Low,Unpaid,8671,Sud,905
+329,47,3162,9118,837,31,0,Email 1,Medium,Unpaid,8044,Nord,7898
+330,36,1676,1600,602,178,0,None,Low,Paid,4218,Ile-de-France,3891
+331,34,6885,6837,887,173,0,Final Notice,High,Paid,9615,Ile-de-France,1457
+332,80,4612,3394,644,112,0,Phone Call,Medium,Partially Paid,5060,Ile-de-France,3325
+333,36,4248,5185,300,119,0,Email 1,Low,Paid,5874,Sud,3718
+334,75,2112,2519,446,148,0,Email 2,Medium,Paid,5581,Nord,2226
+335,72,2260,9226,586,121,0,Phone Call,Medium,Paid,2014,Ouest,6822
+336,79,3509,3142,352,31,0,None,Medium,Paid,3789,Sud,6074
+337,40,3124,4597,603,118,0,None,Low,Paid,9103,Sud,2560
+338,26,2533,1566,368,38,0,Email 2,Low,Paid,7148,Nord,645
+339,29,2405,3661,660,11,0,Email 1,Low,Paid,7766,Est,5828
+340,18,6422,714,519,174,0,Phone Call,Low,Paid,2364,Sud,6412
+341,75,7567,5492,874,17,0,Email 1,High,Partially Paid,3629,Est,2828
+342,18,3363,7793,884,148,1,None,Low,Paid,5919,Est,3834
+343,51,4221,9474,460,140,0,Email 1,Medium,Partially Paid,5675,Ile-de-France,6826
+344,65,7786,3323,388,148,0,None,Low,Paid,8872,Nord,2662
+345,18,4317,7238,884,125,0,Email 1,Medium,Paid,6638,Est,7581
+346,33,3197,2767,888,135,0,Email 2,Medium,Partially Paid,4651,Nord,2179
+347,78,6526,8080,458,45,0,Final Notice,High,Paid,609,Ile-de-France,6530
+348,81,4535,230,788,103,1,Email 2,Low,Paid,7940,Nord,2741
+349,80,3670,3083,623,134,0,Email 2,Low,Paid,3866,Sud,3214
+350,39,1960,4378,680,150,0,Final Notice,Low,Unpaid,371,Est,2026
+351,84,5654,7226,401,85,0,Final Notice,Low,Paid,6998,Nord,716
+352,43,7842,8330,793,149,1,Phone Call,Low,Paid,615,Ouest,7268
+353,33,1042,7794,318,88,0,Phone Call,Low,Partially Paid,6911,Nord,3744
+354,68,3390,6740,753,21,0,Email 2,Low,Paid,6010,Est,6513
+355,74,1863,5568,781,91,0,Email 2,Medium,Paid,2253,Ile-de-France,1303
+356,46,5124,1020,893,28,0,None,Low,Paid,4942,Ile-de-France,1859
+357,64,3395,7664,696,12,0,None,Low,Partially Paid,864,Est,2665
+358,79,1719,8784,578,1,1,Phone Call,Low,Paid,1268,Sud,3274
+359,33,6142,9423,664,28,0,Phone Call,Medium,Paid,7454,Sud,3181
+360,65,805,8602,630,179,1,None,High,Paid,8976,Ile-de-France,2730
+361,56,1267,9030,643,26,0,None,Medium,Unpaid,4571,Ile-de-France,3261
+362,50,6651,3341,754,49,0,Email 1,Medium,Paid,5229,Est,4421
+363,40,4970,645,364,94,0,Email 1,Low,Unpaid,2237,Sud,769
+364,27,803,4446,375,150,0,None,Medium,Paid,4054,Ile-de-France,5959
+365,51,6766,3910,442,87,1,Email 1,Low,Unpaid,935,Sud,5112
+366,69,1445,7306,772,43,0,Final Notice,Low,Unpaid,6394,Ile-de-France,6369
+367,27,917,9105,716,21,0,Phone Call,Medium,Paid,7891,Nord,7199
+368,36,3728,2132,604,170,0,Phone Call,High,Paid,325,Ouest,7476
+369,75,6525,8536,796,164,0,None,Low,Paid,9726,Nord,3268
+370,18,3351,371,590,96,0,Email 2,Medium,Paid,7774,Ile-de-France,2221
+371,21,6917,3611,401,2,0,None,Medium,Partially Paid,3861,Ouest,7894
+372,33,5842,1871,566,117,0,Email 1,Low,Paid,1985,Ouest,5410
+373,41,7517,9554,302,18,1,Email 2,Low,Paid,4932,Ile-de-France,4178
+374,19,6360,4461,384,22,0,Email 1,Low,Paid,4603,Ile-de-France,5901
+375,49,5089,7169,627,156,0,Final Notice,Low,Unpaid,2778,Sud,6038
+376,41,1646,1020,749,29,0,Email 1,Low,Paid,9462,Ile-de-France,6179
+377,29,3562,8290,753,38,0,Final Notice,Low,Paid,8832,Est,7983
+378,67,6311,3530,520,107,0,Final Notice,Low,Paid,7754,Ile-de-France,4251
+379,52,7993,4535,453,110,0,Email 1,Medium,Unpaid,4078,Est,819
+380,50,6354,3860,311,24,1,Email 1,Medium,Partially Paid,1367,Ile-de-France,2700
+381,50,7116,2150,432,127,0,Final Notice,High,Paid,4042,Sud,6275
+382,78,6564,1265,603,110,0,Email 2,Low,Paid,2575,Est,3698
+383,68,7269,8667,592,135,0,Final Notice,Medium,Paid,6754,Nord,4769
+384,60,6329,2133,599,105,0,Phone Call,High,Paid,1581,Est,766
+385,29,1941,6567,342,143,0,Final Notice,Medium,Unpaid,1986,Sud,383
+386,84,7779,245,642,71,0,Email 2,Low,Partially Paid,2240,Est,5940
+387,82,2610,4488,625,128,0,Phone Call,Medium,Paid,3966,Ile-de-France,4003
+388,50,1523,7932,797,107,0,None,Low,Unpaid,7604,Ile-de-France,3665
+389,57,1024,8723,663,4,0,None,Low,Paid,8320,Sud,2334
+390,60,5427,8996,726,2,0,Email 2,Medium,Partially Paid,5968,Ouest,4693
+391,61,5008,8273,320,131,1,Final Notice,Medium,Unpaid,9043,Ile-de-France,1565
+392,46,7083,2732,706,103,0,Email 1,Low,Paid,7493,Nord,229
+393,30,5454,4594,635,63,0,Email 2,High,Partially Paid,4103,Sud,4834
+394,29,2848,8156,416,105,0,Phone Call,Medium,Paid,2076,Est,7559
+395,63,7033,7611,423,97,0,Phone Call,Low,Paid,5231,Est,6357
+396,19,5549,9255,698,9,0,None,High,Paid,2994,Nord,7466
+397,52,5215,1928,350,148,0,Phone Call,Low,Paid,3744,Ile-de-France,2160
+398,25,2373,9230,623,127,1,Email 2,High,Partially Paid,5594,Sud,7538
+399,43,2628,4905,440,45,0,Phone Call,Medium,Unpaid,7531,Nord,3772
+400,51,2717,906,769,154,0,Email 2,Low,Partially Paid,7371,Ile-de-France,7482
+401,24,5034,9755,633,65,0,Email 1,Medium,Unpaid,1644,Sud,6687
+402,75,7788,7586,672,168,0,None,Medium,Unpaid,3144,Est,7779
+403,46,2826,8302,863,111,0,Phone Call,Medium,Paid,242,Sud,2594
+404,53,7202,1968,793,12,0,Email 2,High,Paid,4085,Ouest,5181
+405,38,4544,7978,838,136,1,Final Notice,Medium,Paid,7954,Sud,1092
+406,53,1701,5790,455,163,0,None,Medium,Partially Paid,7269,Ouest,6958
+407,27,5585,7927,590,85,0,Email 1,High,Unpaid,7130,Sud,2221
+408,41,2839,5529,443,89,0,Email 2,Medium,Paid,6828,Ouest,2684
+409,81,809,9176,405,57,1,Email 1,Low,Partially Paid,8362,Est,4296
+410,66,1060,3664,719,53,0,Email 1,High,Partially Paid,8844,Ile-de-France,2323
+411,53,6838,1489,301,11,0,Phone Call,Low,Paid,6331,Ouest,4622
+412,41,2473,7374,888,13,0,Phone Call,Medium,Paid,3512,Ouest,3288
+413,40,3019,924,389,120,0,Email 2,High,Paid,1499,Est,3337
+414,79,7841,2365,644,161,0,Final Notice,Medium,Paid,2158,Ouest,4236
+415,54,2860,1036,649,120,0,Email 2,Medium,Paid,5162,Nord,4624
+416,29,6087,6502,758,19,0,Final Notice,Medium,Paid,4039,Est,443
+417,72,4513,3945,562,74,1,Email 1,Low,Paid,2035,Nord,7691
+418,30,2419,1896,650,143,0,None,High,Paid,7977,Est,4561
+419,40,1120,8345,407,69,0,Email 2,Low,Unpaid,857,Ouest,7387
+420,47,2142,7314,885,55,0,Email 2,Low,Paid,3823,Nord,4804
+421,34,6532,826,338,100,0,Final Notice,Low,Partially Paid,6770,Ouest,6900
+422,79,3176,2836,458,131,0,Email 1,Medium,Paid,9241,Est,4923
+423,30,3632,2013,882,110,0,Email 1,Medium,Paid,298,Ouest,2376
+424,76,3624,9888,611,124,0,Final Notice,Medium,Unpaid,7244,Nord,5020
+425,36,2794,7757,540,131,0,Email 1,Low,Paid,923,Nord,3301
+426,66,3758,2566,744,19,0,Phone Call,Low,Paid,4232,Ouest,5571
+427,29,6839,9141,597,137,0,None,Low,Partially Paid,4306,Sud,988
+428,78,2838,7412,335,23,1,Email 2,Low,Paid,2799,Est,2143
+429,36,4290,8294,383,153,0,None,Medium,Paid,6578,Est,1441
+430,26,4477,8006,751,36,0,Email 2,Low,Paid,4875,Ouest,7227
+431,45,1918,4976,684,53,0,Phone Call,Low,Paid,5326,Sud,3820
+432,69,2404,7387,471,102,0,Email 1,Low,Paid,6582,Nord,2983
+433,33,7261,992,675,148,0,Final Notice,Low,Paid,1802,Ile-de-France,7604
+434,29,4827,4775,661,37,0,Phone Call,Low,Unpaid,2657,Ile-de-France,5492
+435,42,1035,2033,858,173,0,None,Low,Partially Paid,3346,Ouest,4312
+436,69,2769,1480,440,3,0,Final Notice,Medium,Partially Paid,9663,Sud,7061
+437,70,5229,1390,417,56,0,Email 1,Medium,Partially Paid,2949,Sud,2515
+438,40,2708,1740,576,172,0,Phone Call,Medium,Unpaid,941,Est,1217
+439,33,1175,7590,519,19,0,Final Notice,High,Paid,1907,Nord,4363
+440,74,4330,9279,325,16,0,Phone Call,Low,Unpaid,4837,Sud,3101
+441,56,6056,1318,820,118,0,Phone Call,Medium,Partially Paid,8105,Ile-de-France,1838
+442,70,3435,5116,309,70,0,Email 1,High,Partially Paid,1243,Nord,1464
+443,59,2370,6981,677,3,0,Email 2,Low,Paid,5696,Nord,2808
+444,75,3360,9647,883,13,1,Final Notice,High,Paid,1466,Ouest,4890
+445,56,6215,9852,451,2,0,Email 1,Low,Paid,3957,Sud,1024
+446,31,4191,9710,348,79,1,Phone Call,Low,Partially Paid,1966,Ouest,251
+447,22,3765,1054,453,54,0,Email 1,Low,Paid,375,Sud,685
+448,52,4443,9275,592,131,0,Email 2,Medium,Partially Paid,262,Est,1012
+449,35,6751,7391,879,119,0,Final Notice,Medium,Paid,4362,Ouest,2421
+450,26,6268,1074,349,23,0,Email 2,Medium,Paid,6502,Ouest,5773
+451,75,4650,4233,830,161,1,None,Low,Paid,7833,Ile-de-France,595
+452,34,1672,5470,359,157,0,Final Notice,Low,Paid,1893,Ouest,3895
+453,24,2052,4072,466,81,0,Email 2,Low,Paid,8106,Sud,2248
+454,63,7213,5395,501,146,0,Phone Call,Low,Paid,1652,Ile-de-France,656
+455,30,6747,9205,445,158,0,Final Notice,High,Unpaid,5540,Ouest,5301
+456,57,7741,8328,738,59,0,Final Notice,Low,Paid,3892,Ouest,1652
+457,59,2114,3120,541,146,0,Email 1,Medium,Paid,599,Est,2220
+458,26,5620,9087,880,48,0,Phone Call,Medium,Partially Paid,4815,Ouest,3185
+459,67,6948,4136,860,62,0,None,Low,Unpaid,1912,Nord,3604
+460,44,3698,5168,782,109,0,Email 2,Medium,Partially Paid,9484,Ile-de-France,256
+461,83,877,5333,407,149,0,Email 1,Low,Paid,8792,Nord,834
+462,22,3421,9616,525,151,0,Email 2,Low,Unpaid,8572,Ile-de-France,6375
+463,46,5027,417,731,108,1,None,Low,Partially Paid,4213,Est,7605
+464,54,1400,2496,718,75,0,None,Medium,Paid,3637,Ouest,7262
+465,55,6668,2262,754,29,0,Final Notice,Low,Paid,9290,Ouest,5623
+466,25,1865,2845,459,57,0,None,Medium,Paid,5599,Ouest,7643
+467,82,2936,1691,822,116,0,Email 2,Medium,Paid,6448,Ile-de-France,4754
+468,34,3249,6283,889,158,0,Phone Call,Low,Unpaid,8557,Ouest,6350
+469,62,3143,4030,376,99,1,Phone Call,Medium,Paid,7382,Nord,7887
+470,21,2663,1412,808,18,0,Final Notice,Medium,Unpaid,8982,Ouest,6508
+471,53,2118,9577,740,175,1,Email 2,Low,Paid,3569,Est,3376
+472,48,5511,4411,553,172,0,Email 2,Low,Paid,7707,Nord,7346
+473,36,4397,7414,619,93,0,None,Medium,Paid,746,Ouest,254
+474,78,7743,2483,562,112,0,Email 2,Low,Paid,8504,Ouest,7231
+475,71,4562,3339,896,145,0,Email 1,Medium,Partially Paid,4633,Sud,1096
+476,56,7365,2239,853,62,0,None,Low,Partially Paid,920,Ile-de-France,2394
+477,36,6784,1804,673,115,0,Email 1,Low,Paid,9269,Nord,4726
+478,56,5942,7024,466,112,0,Final Notice,Low,Paid,7008,Sud,3005
+479,84,5470,462,758,46,0,Phone Call,Low,Paid,2381,Est,6167
+480,62,2990,2704,579,56,0,Final Notice,Medium,Partially Paid,3618,Ile-de-France,6781
+481,30,1792,4386,601,117,0,Phone Call,Low,Paid,8989,Nord,4924
+482,75,3512,3838,830,44,0,Final Notice,Medium,Paid,4443,Ouest,1277
+483,37,2992,2569,879,160,0,Email 2,High,Partially Paid,272,Nord,253
+484,78,2048,4895,517,144,0,Email 1,Medium,Unpaid,1773,Ouest,7953
+485,56,3854,6250,401,3,0,Phone Call,Medium,Paid,2547,Ile-de-France,4287
+486,18,5398,656,853,147,0,None,Low,Paid,3164,Ouest,7700
+487,20,4833,9117,587,46,0,Email 1,Low,Partially Paid,4780,Est,6581
+488,79,2797,2908,466,142,1,None,Medium,Partially Paid,946,Ouest,5699
+489,80,5716,5250,335,46,0,Email 1,Low,Paid,506,Est,1816
+490,42,4487,7661,652,77,0,Email 1,Medium,Unpaid,6719,Ile-de-France,3302
+491,73,2951,2819,372,123,0,Final Notice,Low,Unpaid,8435,Ile-de-France,6693
+492,50,4818,6606,652,74,0,Phone Call,Medium,Paid,8697,Nord,6212
+493,55,3910,3841,369,102,0,Phone Call,High,Paid,6360,Est,2957
+494,23,2770,9866,724,136,0,Email 1,High,Paid,7657,Est,886
+495,75,997,4098,860,89,0,Email 2,Medium,Partially Paid,3590,Sud,4468
+496,61,6565,2503,816,143,0,Email 2,Medium,Paid,1192,Sud,6223
+497,62,3426,8880,727,68,0,None,Medium,Partially Paid,1464,Sud,6831
+498,49,7334,9839,838,60,0,None,Medium,Partially Paid,390,Ouest,4372
+499,62,2002,394,459,137,0,Final Notice,Low,Paid,5615,Sud,3867
+500,78,7497,5443,448,49,1,Email 1,Low,Partially Paid,6106,Est,2978

@@ -1,2 +1,2 @@
 # Data-CreditRecouvrement
-Optimisation de recouvrement BtoC, réduction DOS et protection public fragile
+Optimisation de recouvrement BtoC, réduction DSO et protection publics fragiles
